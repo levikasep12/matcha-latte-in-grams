@@ -20,6 +20,10 @@ from pathlib import Path
 # layering steps, and one temperature plus ratio tip. The ratios are
 # the classic cafe ones scaled to a home glass: 4g matcha whisked in
 # 60g water (1:15), over 160g milk, sweetened with 12g syrup.
+# Sifting first prevents the clumps whisking cannot fix; 75 degrees
+# extracts sweetness without scorching the powder bitter; and the
+# spoon layering is not just looks, it lets the first sip be milk
+# and the last be matcha before the stir evens them out.
 TEXT = (
     "Iced Matcha Latte: Sift 4g ceremonial matcha into a bowl. Add "
     "60g water at 75°C (hotter turns it bitter) and whisk in a fast W "
